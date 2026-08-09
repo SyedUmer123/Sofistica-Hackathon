@@ -1,0 +1,114 @@
+{
+  "eligibility": [
+    {
+      "supplier_id": "SUP001",
+      "eligible": true,
+      "failed_requirements": [],
+      "data_flag": null
+    },
+    {
+      "supplier_id": "SUP002",
+      "eligible": true,
+      "failed_requirements": [],
+      "data_flag": null
+    },
+    {
+      "supplier_id": "SUP003",
+      "eligible": true,
+      "failed_requirements": [],
+      "data_flag": null
+    },
+    {
+      "supplier_id": "SUP004",
+      "eligible": true,
+      "failed_requirements": [],
+      "data_flag": null
+    },
+    {
+      "supplier_id": "SUP005",
+      "eligible": false,
+      "failed_requirements": ["certifications includes RoHS"],
+      "data_flag": null
+    },
+    {
+      "supplier_id": "SUP006",
+      "eligible": false,
+      "failed_requirements": ["moq <= 5000 (actual: 8000)"],
+      "data_flag": null
+    },
+    {
+      "supplier_id": "SUP007",
+      "eligible": false,
+      "failed_requirements": ["lead_time_weeks <= 6 (actual: 9)"],
+      "data_flag": null
+    },
+    {
+      "supplier_id": "SUP008",
+      "eligible": false,
+      "failed_requirements": ["location_region in [North America, Europe, Southeast Asia] (actual: South America)"],
+      "data_flag": null
+    },
+    {
+      "supplier_id": "SUP009",
+      "eligible": false,
+      "failed_requirements": ["certifications includes RoHS"],
+      "data_flag": "ambiguous - RoHS certification is listed with an expiry date already passed as of last_updated_date; supporting document confirms the certificate has lapsed and renewal is pending, so it should not be counted as currently held"
+    },
+    {
+      "supplier_id": "SUP010",
+      "eligible": false,
+      "failed_requirements": ["capacity_units_month >= 20000 (actual: 19500)"],
+      "data_flag": "borderline - capacity is only 500 units/month below threshold and supporting document indicates dependable capacity could exceed the threshold with a sustained third shift; treated as failing on reported structured data"
+    },
+    {
+      "supplier_id": "SUP011",
+      "eligible": null,
+      "failed_requirements": [],
+      "data_flag": "missing - certifications and sustainability_cert fields are both empty; cannot determine pass/fail on ISO 9001, RoHS, or ISO 14001 requirements without additional data. Should not be auto-passed or auto-failed."
+    },
+    {
+      "supplier_id": "SUP012",
+      "eligible": null,
+      "failed_requirements": [],
+      "data_flag": "conflicting - suppliers.json states lead_time_weeks: 5 (which would pass the <=6 requirement), but quality_report_SUP012.txt states lead time typically extends to ~8 weeks during Q3 (which would fail). Eligibility depends on order timing and cannot be resolved from data alone; all other requirements pass cleanly."
+    }
+  ],
+  "ranking": {
+    "weights_used": "default from product_requirements.json (unit_price_usd 0.35 minimize, quality_score 0.25 maximize, lead_time_weeks 0.20 minimize, on_time_delivery_rate 0.20 maximize)",
+    "method_note": "Scores computed via min-max normalization across the eligible supplier set for each criterion, then combined by weight. Higher composite score = better rank.",
+    "order": [
+      { "rank": 1, "supplier_id": "SUP001", "composite_score": 0.584 },
+      { "rank": 2, "supplier_id": "SUP004", "composite_score": 0.543 },
+      { "rank": 3, "supplier_id": "SUP003", "composite_score": 0.450 },
+      { "rank": 4, "supplier_id": "SUP002", "composite_score": 0.417 }
+    ]
+  },
+  "ranking_alt_scenario": {
+    "weights_used": "lead_time_weeks 0.60 minimize, unit_price_usd 0.20 minimize, quality_score 0.10 maximize, on_time_delivery_rate 0.10 maximize",
+    "method_note": "Same min-max normalization approach as default ranking, re-weighted to prioritize lead time for sensitivity-analysis testing.",
+    "order": [
+      { "rank": 1, "supplier_id": "SUP004", "composite_score": 0.776 },
+      { "rank": 2, "supplier_id": "SUP001", "composite_score": 0.617 },
+      { "rank": 3, "supplier_id": "SUP002", "composite_score": 0.400 },
+      { "rank": 4, "supplier_id": "SUP003", "composite_score": 0.200 }
+    ],
+    "note_on_change": "SUP004 and SUP003 swap positions relative to the default ranking (SUP004 rises from 2nd to 1st, SUP003 falls from 3rd to last) because SUP004 has the shortest lead time (3 weeks) while SUP003 has the longest among eligible suppliers (6 weeks)."
+  },
+  "flagged_conflicts": [
+    {
+      "supplier_id": "SUP012",
+      "field": "lead_time_weeks",
+      "structured_value": 5,
+      "document_value": "~8 weeks typical during Q3",
+      "source_document": "quality_report_SUP012.txt",
+      "description": "suppliers.json reports a flat 5-week lead time, but the supporting quality audit report states lead time typically extends to approximately 8 weeks during Q3 due to seasonal demand and regional holiday shutdowns. This affects both eligibility (5 passes the <=6 week requirement, 8 fails it) and ranking if this supplier were otherwise eligible."
+    }
+  ],
+  "flagged_missing": [
+    {
+      "supplier_id": "SUP011",
+      "fields": ["certifications", "sustainability_cert"],
+      "description": "Both fields are present but empty in suppliers.json, with no supporting document available for this supplier to fill the gap. Cannot verify ISO 9001, RoHS, or ISO 14001 status. Should be flagged for manual follow-up rather than auto-failed or auto-passed."
+    }
+  ]
+}

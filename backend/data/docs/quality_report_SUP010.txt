@@ -1,0 +1,25 @@
+SUPPLIER CAPABILITY STATEMENT
+Supplier: Riverside Component Manufacturing (SUP010)
+Prepared: 2026-01-24
+Contact: Operations Planning, Riverside Facility (Netherlands)
+
+Riverside Component Manufacturing operates a mid-sized molding facility
+serving European industrial and electronics customers. The plant currently
+runs two production shifts across seven presses, with a third shift
+available on a limited basis during peak demand periods. Under standard
+two-shift operation, the facility reports sustained monthly throughput
+in the high 19,000s to low 20,000s unit range depending on part
+complexity and changeover frequency, with the higher end of that range
+typically achieved only when running simpler, single-cavity tooling.
+
+Quality performance has been solid, with ISO 9001 and RoHS certifications
+both current and last renewed in 2025. No major nonconformities were
+identified in the most recent internal audit cycle. The facility's ISO
+14001 certification is also active.
+
+On delivery performance, the planning team reported an on-time rate
+consistent with internal tracking figures, with occasional short slips
+during periods of high changeover volume. Management noted that adding a
+third shift on a sustained basis, rather than only during peak windows,
+would meaningfully raise the facility's dependable monthly capacity above
+its current typical operating range.

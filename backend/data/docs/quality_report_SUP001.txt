@@ -1,0 +1,26 @@
+SUPPLIER QUALITY AUDIT SUMMARY
+Supplier: Meridian Molding Co. (SUP001)
+Audit Date: 2026-01-18
+Auditor: Third-party QMS Assessor, Great Lakes Region Office
+
+Meridian Molding Co. was audited at its primary facility in Ohio as part of
+routine annual supplier qualification. The facility operates eleven
+injection molding presses ranging from 80 to 650 tons, with in-house
+tooling and secondary assembly cells. The audit confirmed that the
+facility's ISO 9001:2015 certificate (originally issued 2021) was renewed
+on 2025-11-02 and remains valid through 2028-11-01, with no major
+nonconformities noted during the surveillance audit.
+
+On the production floor, the auditor reviewed the last two quarters of
+delivery performance logs. Across 46 shipments in that window, 44 were
+delivered on or ahead of the confirmed ship date, consistent with the
+supplier's reported on-time delivery rate. One minor finding was noted:
+incoming raw material lot traceability records for a single resin batch
+were incomplete, and a corrective action request was issued with a 30-day
+closure window.
+
+The facility's RoHS compliance documentation was reviewed and found
+current, covering all resin grades used for enclosure production. Overall,
+the audit concluded with a "Pass - Minor Finding" disposition, and the
+supplier remains approved for new sourcing programs pending closure of the
+traceability corrective action.

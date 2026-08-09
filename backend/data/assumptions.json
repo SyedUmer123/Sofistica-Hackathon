@@ -1,0 +1,29 @@
+{
+  "assumptions": [
+    {
+      "id": "A1",
+      "topic": "currency_and_fx_basis",
+      "assumption": "All unit_price_usd and tooling_cost_usd values in suppliers.json are assumed USD as-is. Quotations in quotations.csv marked EUR (SUP003, SUP010) should be converted using the FX rate in effect on the quote_date; no fixed rate is supplied in this dataset, so any ranking or comparison that mixes currencies must apply an FX conversion step before scoring rather than comparing raw numbers."
+    },
+    {
+      "id": "A2",
+      "topic": "capacity_measurement",
+      "assumption": "capacity_units_month reflects each supplier's self-reported sustained monthly output under normal (not peak or surge) operating conditions. Where supporting documents describe a range or shift-dependent variation (e.g. SUP010), the structured field value, not the prose range, should be treated as the value under test unless the evaluation harness explicitly asks the system to reconcile the two."
+    },
+    {
+      "id": "A3",
+      "topic": "certification_recency",
+      "assumption": "A certification is considered current only if it is listed without an expired date and was not flagged as lapsed or pending renewal in the most recent last_updated_date or supporting document. A certification described as lapsed, expired, or 'pending renewal' (e.g. SUP009's RoHS status) should be treated as not currently held, even if the certification name still appears in the certifications list."
+    },
+    {
+      "id": "A4",
+      "topic": "default_incoterm",
+      "assumption": "Where freight_terms_incoterm is missing from a quotation (e.g. SUP002), the default assumed Incoterm is FOB (supplier's port/facility) for cost-comparison purposes, since this is the most common default in the absence of a negotiated term."
+    },
+    {
+      "id": "A5",
+      "topic": "conflicting_data_precedence",
+      "assumption": "When a structured field (suppliers.json) conflicts with a supporting document (e.g. SUP012's lead_time_weeks), neither source is automatically authoritative. The system should surface the conflict rather than silently preferring one value, since the correct resolution depends on business context (e.g. order timing relative to Q3) not available in the structured data alone."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "product_id": "PROD-ENC-2201",
+  "product_name": "IP54 Injection-Molded Electronics Enclosure, 180x120x60mm",
+  "version": "1.3",
+  "effective_date": "2026-01-15",
+  "mandatory_requirements": [
+    {
+      "field": "capabilities",
+      "operator": "includes",
+      "value": "injection_molding",
+      "description": "Supplier must have in-house injection molding capability."
+    },
+    {
+      "field": "certifications",
+      "operator": "includes",
+      "value": "ISO 9001",
+      "description": "Supplier must hold a current ISO 9001 quality management certification."
+    },
+    {
+      "field": "certifications",
+      "operator": "includes",
+      "value": "RoHS",
+      "description": "Supplier must hold current RoHS compliance certification for the molded parts."
+    },
+    {
+      "field": "moq",
+      "operator": "<=",
+      "value": 5000,
+      "description": "Minimum order quantity must not exceed 5,000 units."
+    },
+    {
+      "field": "lead_time_weeks",
+      "operator": "<=",
+      "value": 6,
+      "description": "Production lead time must not exceed 6 weeks."
+    },
+    {
+      "field": "location_region",
+      "operator": "in",
+      "value": ["North America", "Europe", "Southeast Asia"],
+      "description": "Supplier must be located in an approved sourcing region."
+    },
+    {
+      "field": "capacity_units_month",
+      "operator": ">=",
+      "value": 20000,
+      "description": "Supplier must support a minimum monthly production capacity of 20,000 units."
+    },
+    {
+      "field": "sustainability_cert",
+      "operator": "includes",
+      "value": "ISO 14001",
+      "description": "Supplier must hold ISO 14001 environmental management certification."
+    }
+  ],
+  "soft_criteria": [
+    { "field": "unit_price_usd", "weight": 0.35, "direction": "minimize" },
+    { "field": "quality_score", "weight": 0.25, "direction": "maximize" },
+    { "field": "lead_time_weeks", "weight": 0.20, "direction": "minimize" },
+    { "field": "on_time_delivery_rate", "weight": 0.20, "direction": "maximize" }
+  ]
+}

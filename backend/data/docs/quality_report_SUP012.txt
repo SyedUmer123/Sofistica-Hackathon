@@ -1,0 +1,25 @@
+SUPPLIER QUALITY AUDIT SUMMARY
+Supplier: Vantage Injection Systems (SUP012)
+Audit Date: 2026-01-29
+Auditor: Third-party QMS Assessor, Southeast Asia Region Office
+
+Vantage Injection Systems was audited at its facility as part of a
+standard supplier requalification cycle. The plant operates a full suite
+of injection molding and secondary assembly lines, and both ISO 9001 and
+RoHS certifications were confirmed current with certificate copies
+provided on request. ISO 14001 environmental certification is also active
+and was last renewed in 2025.
+
+On production scheduling, the plant manager explained that standard lead
+time for new tooling programs runs approximately 5 weeks under normal
+operating conditions. However, the manager was clear that lead time
+typically extends to around 8 weeks during Q3 each year, driven by
+regional holiday shutdowns and a seasonal surge in orders from other
+customer accounts that compete for press capacity during that period.
+Programs scheduled to launch or reorder during Q3 should plan around the
+extended timeline rather than the standard baseline figure.
+
+Delivery performance outside of the Q3 seasonal window has been
+consistent with the facility's reported on-time delivery rate. The
+auditor's overall disposition was "Pass," with a note flagging the
+seasonal lead-time variance for procurement planning purposes.

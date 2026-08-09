@@ -1,0 +1,26 @@
+SUPPLIER QUALITY AUDIT SUMMARY
+Supplier: Coastal Plastics Solutions (SUP009)
+Audit Date: 2026-02-05
+Auditor: Regional Supplier Quality Team
+
+Coastal Plastics Solutions was visited for a routine requalification audit
+following a customer complaint investigation closed in late 2025. The
+facility runs a modest but well-maintained injection molding operation
+serving primarily regional electronics and consumer goods accounts. ISO
+9001 documentation was reviewed on-site and confirmed current with no
+findings.
+
+On environmental compliance, the plant manager stated that the facility
+"used to carry full RoHS sign-off but that lapsed a couple months back
+during a lab re-accreditation delay," and that renewal paperwork has been
+submitted but not yet returned by the testing lab as of the audit date.
+No formal RoHS certificate number or new expiration date could be
+confirmed during the visit, and the auditor was unable to independently
+verify current compliance status from documentation on hand.
+
+Delivery performance was reviewed for the trailing two quarters, showing
+generally consistent shipments with occasional short delays attributed to
+resin supply constraints. The auditor's overall recommendation was
+"conditional pass, pending RoHS documentation update," flagging the
+certification status as unresolved rather than a clear pass or fail until
+updated paperwork is received and reviewed.
